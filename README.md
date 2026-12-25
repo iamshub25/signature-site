@@ -40,4 +40,4 @@ Everything is in `skills/signature-site/`.
 - `SKILL.md`: the method.
 - `research.md`: notes on sites already studied. It grows with every project.
 - `scripts/`: `research.mjs` captures reference sites, `check.mjs` tests a finished page.
-- `examples/` and `shots/`: code and screenshots from Plod and Aman Clinic, the two sites that set the standard. Learn from them; do not reuse their look.
+- `examples/` and `shots/`: code from Plod, Aman Clinic and Curtain, the three sites that set the standard, and screenshots of the first two. Learn from them; do not reuse their look.
