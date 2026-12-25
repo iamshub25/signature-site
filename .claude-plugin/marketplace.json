@@ -1,0 +1,14 @@
+{
+  "name": "iamshub25",
+  "owner": {
+    "name": "iamshub25"
+  },
+  "description": "Skills by iamshub25",
+  "plugins": [
+    {
+      "name": "signature-site",
+      "source": "./",
+      "description": "Makes websites that do not look like templates: research the best sites first, then build the page around one real object from the business."
+    }
+  ]
+}
